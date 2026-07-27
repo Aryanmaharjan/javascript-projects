@@ -2,7 +2,7 @@
 
 Welcome! 👋
 
-This repository contains my JavaScript learning journey as I prepare for QA Automation using Playwright.
+This repository contains my JavaScript learning journey
 
 ## 📚 Topics Completed
 
